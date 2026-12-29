@@ -1,0 +1,67 @@
+/* Adapted from M. Shafiul Alam's sample */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { min-height: 100vh; font-family: Arial, sans-serif; background: #eef3f0; color: #1d2a24; }
+
+header { background: #17402f; border-bottom: 4px solid #e9a23b; padding: 0 5vw; }
+nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 16px 0; }
+nav h1 { margin: 0; }
+.nav_logo a, .nav_link a { color: #fff; text-decoration: none; }
+.nav_link { display: flex; flex-wrap: wrap; list-style: none; }
+.nav_link li { padding: 0 12px; }
+.nav_link a { padding-bottom: 4px; background: linear-gradient(#e9a23b, #e9a23b) left bottom / 0 2px no-repeat; transition: background-size 0.25s; }
+.nav_link a:hover, .nav_link a:focus { background-size: 100% 2px; }
+.nav_link .logout { color: #ffc2b8; }
+
+h1, h2, h3 { font-family: "Fredoka", Arial, sans-serif; color: #17402f; margin-bottom: 14px; text-align: center; }
+.nav_logo h1 a { color: #fff; }
+p { margin-bottom: 10px; line-height: 1.5; }
+
+main { padding: 24px 16px; animation: appear 0.4s ease; }
+.login_box, .dashboard_box { max-width: 960px; margin: 0 auto 20px; padding: 28px; background: #fff; border: 1px solid #d5e0da; border-radius: 8px; overflow-x: auto; }
+.login_box { max-width: 420px; }
+
+.login_form { display: flex; flex-direction: column; }
+.login_form label { font-weight: bold; margin-bottom: 6px; }
+input, select { padding: 8px; border: 1px solid #b7c6be; border-radius: 4px; font-size: 15px; transition: border-color 0.2s, box-shadow 0.2s; }
+input:focus, select:focus { outline: none; border-color: #2c7a55; box-shadow: 0 0 0 3px #cde6da; }
+.login_form input, .login_form select { padding: 12px; margin-bottom: 16px; }
+
+.btn, .login_form button { display: inline-block; padding: 9px 14px; border: none; border-radius: 4px; background: #17402f; color: #fff; font-size: 14px; text-align: center; text-decoration: none; cursor: pointer; transition: transform 0.15s, filter 0.15s; }
+.login_form button { padding: 13px; font-size: 16px; }
+.btn:hover, .login_form button:hover { filter: brightness(1.2); transform: translateY(-1px); }
+.btn:active, .login_form button:active { transform: scale(0.97); }
+.btn-green { background: #2c7a55; }
+.btn-red { background: #b23a2e; }
+.btn-yellow { background: #e9a23b; color: #1d2a24; }
+
+table { width: 100%; border-collapse: collapse; margin: 8px 0 28px; }
+th, td { padding: 11px; border-bottom: 1px solid #dde6e1; text-align: left; }
+th { background: #dfece5; color: #17402f; }
+td { transition: background-color 0.2s; }
+tr:hover td { background: #fdf5e6; }
+.rating-form { display: flex; flex-wrap: wrap; gap: 6px; }
+.rating-form input[type="number"] { width: 70px; }
+
+.msg { padding: 12px; margin-bottom: 18px; border-radius: 4px; text-align: center; font-weight: bold; animation: drop 0.35s ease; }
+.ok { background: #e0f1e8; color: #1f6342; }
+.err { background: #fbe6e3; color: #99291f; }
+.good { color: #1f6342; font-weight: bold; }
+.bad { color: #b23a2e; font-weight: bold; }
+.link { color: #1f5f99; font-weight: bold; text-decoration: none; }
+.code { color: #99291f; font-weight: bold; font-size: 1.2em; letter-spacing: 2px; }
+
+.hero { max-width: 700px; margin: 0 auto; padding: 40px 0; text-align: center; }
+.hero h1 { font-size: 2.6rem; }
+.hero p { margin-bottom: 22px; font-size: 1.1rem; }
+.features, .card-container { display: flex; flex-wrap: wrap; gap: 18px; max-width: 900px; margin: 16px auto 28px; }
+.feature-card, .card { flex: 1; min-width: 200px; padding: 20px; border-radius: 8px; text-align: center; }
+.feature-card { background: #fff; border: 1px solid #d5e0da; border-top: 4px solid #2c7a55; transition: border-top-color 0.25s, transform 0.25s; }
+.feature-card:hover { border-top-color: #e9a23b; transform: translateY(-3px); }
+.card { color: #fff; }
+.card h2 { color: #fff; font-size: 2.4rem; margin: 0; }
+.card-saved { background: #2c7a55; }
+.card-wasted { background: #b23a2e; }
+
+@keyframes appear { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes drop { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
